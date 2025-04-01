@@ -1,6 +1,3 @@
-POST /api/auth/login
-
-Code
 
 **Request:**
 ```json
