@@ -1,10 +1,8 @@
 # Vehicle Endpoints
-Get All Vehicles
+## Get All Vehicles
 Code
-`GET /api/vehicles`
-Response:
+GET /api/vehicles
 
-JSON
 [
   {
     "id": "number",
@@ -16,7 +14,7 @@ JSON
     "currentMileage": "number"
   }
 ]
-`Get Vehicle Details`
+# Get Vehicle Details
 Code
 GET /api/vehicles/{id}
 Response:
@@ -52,7 +50,7 @@ JSON
     }
   ]
 }
-`Create Vehicle`
+# Create Vehicle
 Code
 POST /api/vehicles
 Request:
@@ -68,7 +66,7 @@ JSON
   "currentMileage": "number",
   "notes": "string"
 }
-`Maintenance Endpoints`
+# Maintenance Endpoints
 Get Maintenance Records
 Code
 GET /api/vehicles/{vehicleId}/maintenance
@@ -86,7 +84,7 @@ JSON
     "serviceProvider": "string"
   }
 ]
-`Create Maintenance Record`
+# Create Maintenance Record
 Code
 POST /api/vehicles/{vehicleId}/maintenance
 Request:
@@ -100,7 +98,7 @@ JSON
   "mileage": "number",
   "serviceProvider": "string"
 }
-`Schedule Maintenance`
+# Schedule Maintenance
 Code
 POST /api/vehicles/{vehicleId}/schedule
 Request:
