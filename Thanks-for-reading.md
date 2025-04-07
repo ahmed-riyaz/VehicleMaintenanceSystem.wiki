@@ -12,7 +12,7 @@ Please be respectful and considerate when interacting with other contributors. W
 
 1. Fork the repository on GitHub
 2. Clone your fork: `git clone https://github.com/YOUR-USERNAME/VehicleMaintenanceSystem.git`
-3. Add the original repository as upstream: `git remote add upstream https://github.com/5amura1-ux/VehicleMaintenanceSystem.git`
+3. Add the original repository as upstream: `git remote add upstream https://github.com/ahmed-riyaz/VehicleMaintenanceSystem.git`
 4. Create a new branch for your feature: `git checkout -b feature-name`
 
 ## Development Process
